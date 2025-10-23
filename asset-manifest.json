@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/portfolio-rayane/static/css/main.3b71cc2a.css",
+    "main.js": "/portfolio-rayane/static/js/main.e491e8c9.js",
+    "static/js/453.13b722d8.chunk.js": "/portfolio-rayane/static/js/453.13b722d8.chunk.js",
+    "index.html": "/portfolio-rayane/index.html",
+    "main.3b71cc2a.css.map": "/portfolio-rayane/static/css/main.3b71cc2a.css.map",
+    "main.e491e8c9.js.map": "/portfolio-rayane/static/js/main.e491e8c9.js.map",
+    "453.13b722d8.chunk.js.map": "/portfolio-rayane/static/js/453.13b722d8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.e491e8c9.js"
+  ]
+}
